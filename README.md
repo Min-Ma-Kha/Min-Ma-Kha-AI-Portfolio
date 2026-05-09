@@ -4,7 +4,7 @@
 
 \## About Me
 
-I am an Applied Artificial Intelligence (A.A.S) student at Houston City College, specializing in Computer Vision, deep learning, and edge AI deployment. This portfolio showcases my technical projects, coursework, and practical applications of machine learning algorithms.
+I am an Associate of Applied Science (A.A.S) student at Houston City College, specializing in Computer Vision, deep learning, and edge AI deployment. This portfolio showcases my technical projects, coursework, and practical applications of machine learning algorithms.
 
 
 
